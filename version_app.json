@@ -1,0 +1,7 @@
+{
+  "latest": "1.0.0",
+  "minimum": null,
+  "ios": "https://apps.apple.com/fr/app/easyloto/id0000000000",
+  "android": "https://play.google.com/store/apps/details?id=fr.julienrott.easyloto",
+  "note": "Descripteur de version d'EasyLoto. 'latest' : dernière version publiée ; 'minimum' : version en dessous de laquelle l'app affiche un dialogue bloquant (null = jamais bloquant). Incrémenter 'latest' à chaque publication de store ; mettre 'minimum' uniquement pour un changement cassant les données locales."
+}
